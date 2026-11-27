@@ -1,6 +1,6 @@
 # XLR8 bot
 
-Total time spent : 68.6 hrs (scaled estimate)
+Total time spent : 68.6 hrs 
 
 ---
 

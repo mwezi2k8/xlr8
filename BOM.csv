@@ -1,0 +1,22 @@
+Part,Qty,Unit price (INR),Total (INR),Used for
+Raspberry Pi Pico W,1,650,650,bot brain + WiFi hotspot
+L298N motor driver,2,150,300,motors + a stable supply for the servo
+200rpm DC gear motor,4,250,1000,drive
+metal motor brackets,4,40,160,motor mounts
+wheels (7 x 4 cm) + rubber bands,4,80,320,wheels with extra grip
+12V lithium battery pack,1,950,950,bot power
+rocker switch,3,15,45,"bot power, controller power, mode switch"
+5mm acrylic sheet (laser cut),1,250,250,chassis
+breadboard,1,40,40,mounting the Pico W
+HC-SR04 ultrasonic sensor,1,70,70,obstacle detection
+SG90 servo,1,110,110,turning the ultrasonic sensor
+IR sensor module,3,40,120,line follower
+ESP-01,1,140,140,controller WiFi
+MPU6050,1,130,130,controller tilt sensing
+3.3V regulator module,1,40,40,controller power
+3.7V lithium cell + holder,1,230,230,controller battery
+perfboard,1,40,40,controller board
+female berg strips,2,20,40,ESP-01 / MPU6050 / regulator sockets
+jumper wires,1,100,100,wiring
+"screws, nuts, double sided tape",1,60,60,assembly
+Total,,,4795,

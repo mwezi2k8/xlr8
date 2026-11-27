@@ -1,6 +1,6 @@
 # XLR8 bot
 
-Total time spent : 55.5 hrs
+Total time spent : 68.6 hrs (scaled estimate)
 
 ---
 
@@ -14,7 +14,7 @@ It was just a fun idea that I wanted to build because it's always cool to build 
 
 ### JOURNAL #2 Ideating and researching the components and design
 
-Time spent : 2 hrs
+Time spent : 2.5 hrs
 
 I started with the Raspberry Pi Pico W that I had. Then I started looking for other components that I would need. After researching and doing some budget calculations that I could allow, I landed on the following parts that I used for the RC bot.
 
@@ -32,7 +32,7 @@ Also there were some parts that I borrowed so they would most likely not be the 
 
 ### JOURNAL #3 Designing the circuit of remote
 
-Time spent : 2 hrs
+Time spent : 2.5 hrs
 
 The main part of designing the circuit was to find out how to connect the MPU6050 to the ESP01 and to send the signals to the remote. While designing the circuit I also added a buck converter to give a steady 3.3 V supply to the MPU6050 and ESP01 because I was going to use a 3.7 V lithium battery, which would not be a stable source. I designed the circuit on KiCad first.
 
@@ -48,7 +48,7 @@ Here is the file of the KiCad that I made.
 
 ### JOURNAL #4 Testing the circuit on the breadboard
 
-Time spent : 2 hrs
+Time spent : 2.5 hrs
 
 After designing the circuit in KiCad, I used a breadboard first to test the circuit so as to find out if all my components are working. Also this helped me to test the circuit in real life for the first time. This was helpful before soldering because this helped in altering the connections and making some changes, which would not be possible after soldering.
 
@@ -56,7 +56,7 @@ After designing the circuit in KiCad, I used a breadboard first to test the circ
 
 ### JOURNAL #5 Placing the components on the perfboard
 
-Time spent : 3.5 hrs
+Time spent : 4.3 hrs
 
 After testing the circuit on the breadboard, I soldered the circuit on the perfboard. For soldering the components on the perfboard, i first marked the position of the MPU6050 and soldered 8 female berg pins in a straight line on the board so that i can remove the the components if needed later.
 
@@ -88,7 +88,7 @@ After this all the berg pins for all the components were this allowed me to chan
 
 ### JOURNAL #6 Making the connection on the perfboard
 
-Time spent : 5 hrs
+Time spent : 6.2 hrs
 
 Then I started connecting the ports of all the components to complete the circuit. First I connected the GND terminal of MPU to that of esp. During this I had to be very careful to not add more solder than needed. I had to remove the solder many times while making the connections because it might short circuit the other connections. 
 
@@ -158,7 +158,7 @@ This is the final photograph of the remote after with I added male berg pins to 
 
 ### JOURNAL #7 Designing the chassis
 
-Time spent : 3.5 hrs
+Time spent : 4.3 hrs
 
 I designed the chassis of the bot where I would fix all the components of the bot like the motors, breadboard with all the connections, battery and all other components.
 
@@ -192,7 +192,7 @@ This is the final file I used for my bot.
 
 ### JOURNAL #8 Lasercutting the chasssis
 
-Time spent : 1 hrs
+Time spent : 1.2 hrs
 
 I then cut the chassis from the acrylic sheet which was 5mm in thickness. I decided to use the acrylic rather than metal or other things because it is lighter than the metal and also it looks aesthetic and  cool for the chassis to be transparent.
 
@@ -200,7 +200,7 @@ I then cut the chassis from the acrylic sheet which was 5mm in thickness. I deci
 
 ### JOURNAL #9 Making the circuit of the bot
 
-Time spent : 3.5 hrs
+Time spent : 4.3 hrs
 
 After cutting the chassis I started designing the circuit of the main board. I made the connections of the motor driver to the Raspberry Pi Pico W, along with the motors to the motor driver, and how the battery connects to the Raspberry Pi Pico W and the motor driver.
 
@@ -214,7 +214,7 @@ I designed the whole circuit on KiCad. This is a screenshot of KiCad and also th
 
 ### JOURNAL #10 Testing the circuit on the breadboard
 
-Time spent : 3.5 hrs
+Time spent : 4.3 hrs
 
 After making the schematics I started making the circuit that I made on KiCad on an actual breadboard with actual components. I connected the ports of the motor driver with the Raspberry Pi Pico W and also checked it. I also connected the power source, the 12 V lithium battery that I am going to use with the bot.
 
@@ -224,7 +224,7 @@ to make the connections very carefully because if the connections were not right
 
 ### JOURNAL #11 The Assembling of bot
 
-Time spent : 6 hrs
+Time spent : 7.4 hrs
 
 After making the schematic and after making the circuit on the breadboard, I started assembling the board, which started with taking the chassis and adding the four metal brackets on the four sides of the chassis. Then I added motors and then the wheels.
 
@@ -252,7 +252,7 @@ This was the final look of my bot after assembling the bot.
 
 ### JOURNAL #12 Writing the code for the bot and the remote (communication part)
 
-Time spent : 3 hrs
+Time spent : 3.7 hrs
 
 After the successfully making the circuit on bread board and completing the assembly of chassis it was time to move toward the most crucial part of the project to make it all sync together and function which was to be controlled by the microcontroller, hence to programme our microcontroller Raspberry Pi Pico W, for which I used the Arduino IDE software available, then I proceeded towards the installation of all the required libraries for coding, like Wifi, UDP and mathematical libraries, after the installation, I started to write the code, in which I defined Wifi credential and communication port. Wrote the logic and function and then after writing the logics and function I gone for configuring the GPIO pins for L298N motor driver, configured PWM frequency and resolution for speed control. Then the next Part was establishment of proper Connection for communication between the bot and the controller, for which I Configured Pico W as a wifi access point to establish wireless connection with ESP-01 Implented UDP packet reception and acknowledegement.
 
@@ -268,7 +268,7 @@ Also we added a very funny name to the Wi-Fi that was "Babydoll" and made it pas
 
 ### JOURNAL #13 Writing the code for the bot (Controlling Part)
 
-Time spent : 4hrs
+Time spent : 4.9hrs
 
 The code is now capable of communication but now need to use the received data for appropriate output, for which I developed the Throttle and Steering calculation using the pitch and roll, then too implemented the separate controls for both side of motors, after that while watching the functioning of the mpu and the response I got to add the Deadzone filtering and speed limitation and then finally implantation of forward, reverse and turning operation was done and I too used PWM signals to regulate motor speed, added smooth acceleration using the ramp control. Now the this all combined made a basic code that would run the bot, so now it was the time to test it. I used the principle of four wheel differential drive on the bot.
 
@@ -282,7 +282,7 @@ The final code of the Raspberry Pi Pico that I uploaded and used at the start wa
 
 ### JOURNAL #14 Testing the code and callibrating it with the remote
 
-Time spent : 2 hrs
+Time spent : 2.5 hrs
 
 After Powering on the bot and the controller after sometime the connection was established then, slowly movement of controller made the bot moved, after that time of use found out an issue fixed that one by implementation of 500 ms communication timeout and also added automatic motor shutdown during the connection loss, also got error and the controller tilted left it goes right, which issue was then resolved by interchanging the connection as it was easy rather than changing the code, also fixed some of the communication issues and then the basic working of bot was ready with properly synced controlling with use of deadzone to avoid the error caused by the movements of the hands. This task was very frustrating as every time I had to change some variables, then re-upload the code, then re-test it. Then again some other problem would arrive, for which I had to again change the code and then re-upload it to the board. It was very tiring on my side. I changed some variables, some values of the variables, and added some new variables, after which the bot was working fine and my final code was ready. 
 
@@ -292,7 +292,7 @@ After Powering on the bot and the controller after sometime the connection was e
 
 ### JOURNAL #15 Adding ultrasonic sensor and servo to the bot
 
-Time spent : 7.5 hrs
+Time spent : 9.3 hrs
 
 After my basic bot was ready and was working fine with the remote, I had some extra time so I thought of adding the ultrasonic sensor and servo to the bot. It would make my bot autonomous and my bot could run on its own without my help.
 
@@ -324,7 +324,7 @@ This is both the codes:
 
 ### JOURNAL #16 Adding IR sensors
 
-Time spent : 7 hrs
+Time spent : 8.7 hrs
 
 After adding the ultrasonic sensor and the bot was moving on its own, I thought of adding an IR sensor so that my bot would be a line-following bot.
 
